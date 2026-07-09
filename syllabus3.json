@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "VI\tGraph Theory\tTypes of graphs, Graph Representation, Sub graphs, Operations on Graphs, Walk, Path, Circuit, Connected Graphs, Disconnected Graph, Components, Homomorphism and Isomorphism of Graphs, Euler and Hamiltonian Graphs, Planar Graph, Graph Set, Cut Vertex, Real life applications of Graph Theory.  \nSelf-learning Topics: Network Flow Problems – Understanding flow in networks and its optimization. Graph Coloring Applications in Scheduling – Use of graph coloring in timetabling and resource allocation. Optimization Techniques – Application of graphs in shortest path problems, spanning trees, and clustering.\t8\tCO6  \n\nText Books:  \n1. Susanna S. Epp, “Discrete Mathematics with Applications”, 5th Edition, Cengage Publications.  \n2. Ralph P. Grimaldi, “Discrete and Combinatorial Mathematics”, 5th Edition, Pearson Publications.  \n3. Edgar Goodaire and Michael Parmenter, “Discrete Mathematics and Graph Theory”, 3rd Edition, Pearson Publications.  \n\nReference Books:  \n1. Kenneth A. Ross, “Discrete Mathematics”, 5th Edition, Pearson Publications.  \n2. Swapan Kumar Sarkar, “Textbook of Discrete Mathematics”, 9th Edition, S. Chand Publications.  \n3. Bernad Kolman, Robert Busby, Sharon Cutler Ross, Nadeem-ur-Rehman, “Discrete Mathematical Structures”, 6th Edition, Pearson Education.  \n4. T. Veera Rajan, “Discrete mathematics with Graph Theory and Combinatorics”, McGraw Hill Publications.  \n5. C. L. Liu “Elements of Discrete Mathematics”, second edition 1985, McGraw-Hill Book Company. Reprinted 2000",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1783605888,
+  "id": "202607092204370b3d3771628b48e1",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202607092204370b3d3771628b48e1",
+  "usage": {
+    "completion_tokens": 370,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 5
+    },
+    "total_tokens": 1374
+  }
+}
